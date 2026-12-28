@@ -1,0 +1,105 @@
+{
+  "edges": [
+    [
+      "Pos Logistik Kampus",
+      "Kantor Rektorat",
+      100
+    ],
+    [
+      "Pos Logistik Kampus",
+      "Gedung Fakultas Teknik",
+      150
+    ],
+    [
+      "Kantor Rektorat",
+      "Gedung Fakultas Ekonomi",
+      80
+    ],
+    [
+      "Kantor Rektorat",
+      "Gedung Fakultas Hukum",
+      120
+    ],
+    [
+      "Gedung Fakultas Teknik",
+      "Perpustakaan",
+      90
+    ],
+    [
+      "Gedung Fakultas Teknik",
+      "Laboratorium Komputer",
+      110
+    ],
+    [
+      "Gedung Fakultas Ekonomi",
+      "Auditorium",
+      100
+    ],
+    [
+      "Gedung Fakultas Hukum",
+      "Auditorium",
+      70
+    ],
+    [
+      "Gedung Fakultas Hukum",
+      "Gedung Perkuliahan",
+      130
+    ],
+    [
+      "Perpustakaan",
+      "Gedung Perkuliahan",
+      90
+    ],
+    [
+      "Laboratorium Komputer",
+      "Gedung Kemahasiswaan",
+      140
+    ],
+    [
+      "Auditorium",
+      "Kantin",
+      100
+    ],
+    [
+      "Gedung Perkuliahan",
+      "Kantin",
+      80
+    ],
+    [
+      "Gedung Perkuliahan",
+      "Masjid",
+      120
+    ],
+    [
+      "Gedung Kemahasiswaan",
+      "Masjid",
+      100
+    ],
+    [
+      "Kantin",
+      "Gedung Administrasi",
+      110
+    ],
+    [
+      "Masjid",
+      "Lapangan Kampus",
+      90
+    ],
+    [
+      "Gedung Administrasi",
+      "Asrama Mahasiswa",
+      100
+    ],
+    [
+      "Lapangan Kampus",
+      "Asrama Mahasiswa",
+      90
+    ],
+    [
+      "Auditorium",
+      "Gedung Perkuliahan",
+      60
+    ]
+  ],
+  "catatan": "Data simulasi graf kampus, tidak berarah, berbobot jarak dalam meter. Titik awal distribusi: Pos Logistik Kampus. Nama lokasi merupakan nama tempat umum di lingkungan kampus."
+}

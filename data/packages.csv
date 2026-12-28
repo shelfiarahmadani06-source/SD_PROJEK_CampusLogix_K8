@@ -1,0 +1,151 @@
+nomor_resi,pengirim,penerima,gedung_tujuan,berat,status
+PKG-2026-0001,Pengirim 001,Penerima 001,Kantor Rektorat,5.3,Dalam proses
+PKG-2026-0002,Pengirim 002,Penerima 002,Gedung Fakultas Teknik,0.69,Dalam proses
+PKG-2026-0003,Pengirim 003,Penerima 003,Gedung Fakultas Ekonomi,2.56,Dalam proses
+PKG-2026-0004,Pengirim 004,Penerima 004,Gedung Fakultas Hukum,2.17,Dalam proses
+PKG-2026-0005,Pengirim 005,Penerima 005,Perpustakaan,6.02,Dalam proses
+PKG-2026-0006,Pengirim 006,Penerima 006,Laboratorium Komputer,5.58,Dalam proses
+PKG-2026-0007,Pengirim 007,Penerima 007,Auditorium,7.19,Dalam proses
+PKG-2026-0008,Pengirim 008,Penerima 008,Gedung Perkuliahan,1.15,Dalam proses
+PKG-2026-0009,Pengirim 009,Penerima 009,Gedung Kemahasiswaan,3.66,Dalam proses
+PKG-2026-0010,Pengirim 010,Penerima 010,Kantin,0.72,Dalam proses
+PKG-2026-0011,Pengirim 011,Penerima 011,Masjid,2.14,Dalam proses
+PKG-2026-0012,Pengirim 012,Penerima 012,Kantor Rektorat,4.29,Dalam proses
+PKG-2026-0013,Pengirim 013,Penerima 013,Gedung Fakultas Teknik,0.7,Dalam proses
+PKG-2026-0014,Pengirim 014,Penerima 014,Gedung Fakultas Ekonomi,1.99,Dalam proses
+PKG-2026-0015,Pengirim 015,Penerima 015,Gedung Fakultas Hukum,5.37,Dalam proses
+PKG-2026-0016,Pengirim 016,Penerima 016,Perpustakaan,4.59,Dalam proses
+PKG-2026-0017,Pengirim 017,Penerima 017,Laboratorium Komputer,2.15,Dalam proses
+PKG-2026-0018,Pengirim 018,Penerima 018,Auditorium,4.92,Dalam proses
+PKG-2026-0019,Pengirim 019,Penerima 019,Gedung Perkuliahan,6.57,Dalam proses
+PKG-2026-0020,Pengirim 020,Penerima 020,Gedung Kemahasiswaan,0.55,Dalam proses
+PKG-2026-0021,Pengirim 021,Penerima 021,Kantin,6.54,Dalam proses
+PKG-2026-0022,Pengirim 022,Penerima 022,Masjid,5.74,Dalam proses
+PKG-2026-0023,Pengirim 023,Penerima 023,Kantor Rektorat,3.05,Dalam proses
+PKG-2026-0024,Pengirim 024,Penerima 024,Gedung Fakultas Teknik,1.67,Dalam proses
+PKG-2026-0025,Pengirim 025,Penerima 025,Gedung Fakultas Ekonomi,7.68,Dalam proses
+PKG-2026-0026,Pengirim 026,Penerima 026,Gedung Fakultas Hukum,3.02,Dalam proses
+PKG-2026-0027,Pengirim 027,Penerima 027,Perpustakaan,1.2,Dalam proses
+PKG-2026-0028,Pengirim 028,Penerima 028,Laboratorium Komputer,1.23,Dalam proses
+PKG-2026-0029,Pengirim 029,Penerima 029,Auditorium,6.86,Dalam proses
+PKG-2026-0030,Pengirim 030,Penerima 030,Gedung Perkuliahan,5.03,Dalam proses
+PKG-2026-0031,Pengirim 031,Penerima 031,Gedung Kemahasiswaan,6.55,Dalam proses
+PKG-2026-0032,Pengirim 032,Penerima 032,Kantin,5.97,Dalam proses
+PKG-2026-0033,Pengirim 033,Penerima 033,Masjid,4.52,Dalam proses
+PKG-2026-0034,Pengirim 034,Penerima 034,Kantor Rektorat,7.8,Dalam proses
+PKG-2026-0035,Pengirim 035,Penerima 035,Gedung Fakultas Teknik,3.34,Dalam proses
+PKG-2026-0036,Pengirim 036,Penerima 036,Gedung Fakultas Ekonomi,4.64,Dalam proses
+PKG-2026-0037,Pengirim 037,Penerima 037,Gedung Fakultas Hukum,6.72,Dalam proses
+PKG-2026-0038,Pengirim 038,Penerima 038,Perpustakaan,5.14,Dalam proses
+PKG-2026-0039,Pengirim 039,Penerima 039,Laboratorium Komputer,6.96,Dalam proses
+PKG-2026-0040,Pengirim 040,Penerima 040,Auditorium,4.83,Dalam proses
+PKG-2026-0041,Pengirim 041,Penerima 041,Gedung Perkuliahan,5.78,Dalam proses
+PKG-2026-0042,Pengirim 042,Penerima 042,Gedung Kemahasiswaan,0.84,Dalam proses
+PKG-2026-0043,Pengirim 043,Penerima 043,Kantin,2.21,Dalam proses
+PKG-2026-0044,Pengirim 044,Penerima 044,Masjid,2.67,Dalam proses
+PKG-2026-0045,Pengirim 045,Penerima 045,Kantor Rektorat,1.1,Dalam proses
+PKG-2026-0046,Pengirim 046,Penerima 046,Gedung Fakultas Teknik,2.25,Dalam proses
+PKG-2026-0047,Pengirim 047,Penerima 047,Gedung Fakultas Ekonomi,1.26,Dalam proses
+PKG-2026-0048,Pengirim 048,Penerima 048,Gedung Fakultas Hukum,2.58,Dalam proses
+PKG-2026-0049,Pengirim 049,Penerima 049,Perpustakaan,5.27,Dalam proses
+PKG-2026-0050,Pengirim 050,Penerima 050,Laboratorium Komputer,3.24,Dalam proses
+PKG-2026-0051,Pengirim 051,Penerima 051,Auditorium,3.28,Dalam proses
+PKG-2026-0052,Pengirim 052,Penerima 052,Gedung Perkuliahan,2.07,Dalam proses
+PKG-2026-0053,Pengirim 053,Penerima 053,Gedung Kemahasiswaan,2.5,Dalam proses
+PKG-2026-0054,Pengirim 054,Penerima 054,Kantin,7.52,Dalam proses
+PKG-2026-0055,Pengirim 055,Penerima 055,Masjid,5.36,Dalam proses
+PKG-2026-0056,Pengirim 056,Penerima 056,Kantor Rektorat,5.07,Dalam proses
+PKG-2026-0057,Pengirim 057,Penerima 057,Gedung Fakultas Teknik,1.78,Dalam proses
+PKG-2026-0058,Pengirim 058,Penerima 058,Gedung Fakultas Ekonomi,5.97,Dalam proses
+PKG-2026-0059,Pengirim 059,Penerima 059,Gedung Fakultas Hukum,1.73,Dalam proses
+PKG-2026-0060,Pengirim 060,Penerima 060,Perpustakaan,3.35,Dalam proses
+PKG-2026-0061,Pengirim 061,Penerima 061,Laboratorium Komputer,7.92,Dalam proses
+PKG-2026-0062,Pengirim 062,Penerima 062,Auditorium,5.3,Dalam proses
+PKG-2026-0063,Pengirim 063,Penerima 063,Gedung Perkuliahan,4.68,Dalam proses
+PKG-2026-0064,Pengirim 064,Penerima 064,Gedung Kemahasiswaan,5.63,Dalam proses
+PKG-2026-0065,Pengirim 065,Penerima 065,Kantin,6.82,Dalam proses
+PKG-2026-0066,Pengirim 066,Penerima 066,Masjid,6.32,Dalam proses
+PKG-2026-0067,Pengirim 067,Penerima 067,Kantor Rektorat,2.22,Dalam proses
+PKG-2026-0068,Pengirim 068,Penerima 068,Gedung Fakultas Teknik,0.74,Dalam proses
+PKG-2026-0069,Pengirim 069,Penerima 069,Gedung Fakultas Ekonomi,2.87,Dalam proses
+PKG-2026-0070,Pengirim 070,Penerima 070,Gedung Fakultas Hukum,2.51,Dalam proses
+PKG-2026-0071,Pengirim 071,Penerima 071,Perpustakaan,2.08,Dalam proses
+PKG-2026-0072,Pengirim 072,Penerima 072,Laboratorium Komputer,7.57,Dalam proses
+PKG-2026-0073,Pengirim 073,Penerima 073,Auditorium,7.07,Dalam proses
+PKG-2026-0074,Pengirim 074,Penerima 074,Gedung Perkuliahan,2.86,Dalam proses
+PKG-2026-0075,Pengirim 075,Penerima 075,Gedung Kemahasiswaan,5.42,Dalam proses
+PKG-2026-0076,Pengirim 076,Penerima 076,Kantin,3.47,Dalam proses
+PKG-2026-0077,Pengirim 077,Penerima 077,Masjid,7.36,Dalam proses
+PKG-2026-0078,Pengirim 078,Penerima 078,Kantor Rektorat,3.94,Dalam proses
+PKG-2026-0079,Pengirim 079,Penerima 079,Gedung Fakultas Teknik,2.49,Dalam proses
+PKG-2026-0080,Pengirim 080,Penerima 080,Gedung Fakultas Ekonomi,2.35,Dalam proses
+PKG-2026-0081,Pengirim 081,Penerima 081,Gedung Fakultas Hukum,4.71,Dalam proses
+PKG-2026-0082,Pengirim 082,Penerima 082,Perpustakaan,2.47,Dalam proses
+PKG-2026-0083,Pengirim 083,Penerima 083,Laboratorium Komputer,4.88,Dalam proses
+PKG-2026-0084,Pengirim 084,Penerima 084,Auditorium,7.23,Dalam proses
+PKG-2026-0085,Pengirim 085,Penerima 085,Gedung Perkuliahan,3.5,Dalam proses
+PKG-2026-0086,Pengirim 086,Penerima 086,Gedung Kemahasiswaan,2.14,Dalam proses
+PKG-2026-0087,Pengirim 087,Penerima 087,Kantin,7.98,Dalam proses
+PKG-2026-0088,Pengirim 088,Penerima 088,Masjid,4.32,Dalam proses
+PKG-2026-0089,Pengirim 089,Penerima 089,Kantor Rektorat,1.18,Dalam proses
+PKG-2026-0090,Pengirim 090,Penerima 090,Gedung Fakultas Teknik,0.85,Dalam proses
+PKG-2026-0091,Pengirim 091,Penerima 091,Gedung Fakultas Ekonomi,1.32,Dalam proses
+PKG-2026-0092,Pengirim 092,Penerima 092,Gedung Fakultas Hukum,5.21,Dalam proses
+PKG-2026-0093,Pengirim 093,Penerima 093,Perpustakaan,6.44,Dalam proses
+PKG-2026-0094,Pengirim 094,Penerima 094,Laboratorium Komputer,3.67,Dalam proses
+PKG-2026-0095,Pengirim 095,Penerima 095,Auditorium,0.98,Dalam proses
+PKG-2026-0096,Pengirim 096,Penerima 096,Gedung Perkuliahan,3.36,Dalam proses
+PKG-2026-0097,Pengirim 097,Penerima 097,Gedung Kemahasiswaan,7.97,Dalam proses
+PKG-2026-0098,Pengirim 098,Penerima 098,Kantin,4.47,Dalam proses
+PKG-2026-0099,Pengirim 099,Penerima 099,Masjid,7.78,Dalam proses
+PKG-2026-0100,Pengirim 100,Penerima 100,Kantor Rektorat,6.96,Dalam proses
+PKG-2026-9999,lika,piaa,Kantor Rektorat,2.5,Selesai
+PKG-2026-0101,Pengirim 101,Penerima 101,Kantor Rektorat,5.62,Dalam proses
+PKG-2026-0102,Pengirim 102,Penerima 102,Gedung Fakultas Teknik,5.99,Dalam proses
+PKG-2026-0103,Pengirim 103,Penerima 103,Gedung Fakultas Ekonomi,6.36,Dalam proses
+PKG-2026-0104,Pengirim 104,Penerima 104,Gedung Fakultas Hukum,6.73,Dalam proses
+PKG-2026-0105,Pengirim 105,Penerima 105,Perpustakaan,7.10,Dalam proses
+PKG-2026-0106,Pengirim 106,Penerima 106,Laboratorium Komputer,0.97,Dalam proses
+PKG-2026-0107,Pengirim 107,Penerima 107,Auditorium,1.34,Dalam proses
+PKG-2026-0108,Pengirim 108,Penerima 108,Gedung Perkuliahan,1.71,Dalam proses
+PKG-2026-0109,Pengirim 109,Penerima 109,Gedung Kemahasiswaan,2.08,Dalam proses
+PKG-2026-0110,Pengirim 110,Penerima 110,Kantin,2.45,Dalam proses
+PKG-2026-0111,Pengirim 111,Penerima 111,Masjid,2.82,Dalam proses
+PKG-2026-0112,Pengirim 112,Penerima 112,Gedung Administrasi,3.19,Dalam proses
+PKG-2026-0113,Pengirim 113,Penerima 113,Lapangan Kampus,3.56,Dalam proses
+PKG-2026-0114,Pengirim 114,Penerima 114,Asrama Mahasiswa,3.93,Dalam proses
+PKG-2026-0115,Pengirim 115,Penerima 115,Kantor Rektorat,4.30,Dalam proses
+PKG-2026-0116,Pengirim 116,Penerima 116,Gedung Fakultas Teknik,4.67,Dalam proses
+PKG-2026-0117,Pengirim 117,Penerima 117,Gedung Fakultas Ekonomi,5.04,Dalam proses
+PKG-2026-0118,Pengirim 118,Penerima 118,Gedung Fakultas Hukum,5.41,Dalam proses
+PKG-2026-0119,Pengirim 119,Penerima 119,Perpustakaan,5.78,Dalam proses
+PKG-2026-0120,Pengirim 120,Penerima 120,Laboratorium Komputer,6.15,Dalam proses
+PKG-2026-0121,Pengirim 121,Penerima 121,Auditorium,6.52,Dalam proses
+PKG-2026-0122,Pengirim 122,Penerima 122,Gedung Perkuliahan,6.89,Dalam proses
+PKG-2026-0123,Pengirim 123,Penerima 123,Gedung Kemahasiswaan,0.76,Dalam proses
+PKG-2026-0124,Pengirim 124,Penerima 124,Kantin,1.13,Dalam proses
+PKG-2026-0125,Pengirim 125,Penerima 125,Masjid,1.50,Dalam proses
+PKG-2026-0126,Pengirim 126,Penerima 126,Gedung Administrasi,1.87,Dalam proses
+PKG-2026-0127,Pengirim 127,Penerima 127,Lapangan Kampus,2.24,Dalam proses
+PKG-2026-0128,Pengirim 128,Penerima 128,Asrama Mahasiswa,2.61,Dalam proses
+PKG-2026-0129,Pengirim 129,Penerima 129,Kantor Rektorat,2.98,Dalam proses
+PKG-2026-0130,Pengirim 130,Penerima 130,Gedung Fakultas Teknik,3.35,Dalam proses
+PKG-2026-0131,Pengirim 131,Penerima 131,Gedung Fakultas Ekonomi,3.72,Dalam proses
+PKG-2026-0132,Pengirim 132,Penerima 132,Gedung Fakultas Hukum,4.09,Dalam proses
+PKG-2026-0133,Pengirim 133,Penerima 133,Perpustakaan,4.46,Dalam proses
+PKG-2026-0134,Pengirim 134,Penerima 134,Laboratorium Komputer,4.83,Dalam proses
+PKG-2026-0135,Pengirim 135,Penerima 135,Auditorium,5.20,Dalam proses
+PKG-2026-0136,Pengirim 136,Penerima 136,Gedung Perkuliahan,5.57,Dalam proses
+PKG-2026-0137,Pengirim 137,Penerima 137,Gedung Kemahasiswaan,5.94,Dalam proses
+PKG-2026-0138,Pengirim 138,Penerima 138,Kantin,6.31,Dalam proses
+PKG-2026-0139,Pengirim 139,Penerima 139,Masjid,6.68,Dalam proses
+PKG-2026-0140,Pengirim 140,Penerima 140,Gedung Administrasi,7.05,Dalam proses
+PKG-2026-0141,Pengirim 141,Penerima 141,Lapangan Kampus,0.92,Dalam proses
+PKG-2026-0142,Pengirim 142,Penerima 142,Asrama Mahasiswa,1.29,Dalam proses
+PKG-2026-0143,Pengirim 143,Penerima 143,Kantor Rektorat,1.66,Dalam proses
+PKG-2026-0144,Pengirim 144,Penerima 144,Gedung Fakultas Teknik,2.03,Dalam proses
+PKG-2026-0145,Pengirim 145,Penerima 145,Gedung Fakultas Ekonomi,2.40,Dalam proses
+PKG-2026-0146,Pengirim 146,Penerima 146,Gedung Fakultas Hukum,2.77,Dalam proses
+PKG-2026-0147,Pengirim 147,Penerima 147,Perpustakaan,3.14,Dalam proses
+PKG-2026-0148,Pengirim 148,Penerima 148,Laboratorium Komputer,3.51,Dalam proses
+PKG-2026-0149,Pengirim 149,Penerima 149,Auditorium,3.88,Dalam proses

@@ -1,0 +1,3 @@
+# Dependensi opsional untuk membuat ulang gambar graf dan traversal.
+matplotlib>=3.8
+networkx>=3.2
