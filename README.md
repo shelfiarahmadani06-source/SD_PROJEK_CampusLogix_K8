@@ -66,6 +66,3 @@ Titik awal distribusi adalah **Pos Logistik Kampus**. Seluruh tujuan pada
 `data/packages.csv` telah diselaraskan dengan vertex pada `data/campus_graph.json`.
 Jumlah vertex (15), edge (20), bobot jalur, dan jumlah paket (150) dipertahankan.
 Gambar pada folder `results/` dibuat ulang dari graph terbaru.
-#� �S�D�_�P�R�O�J�E�K�_�C�a�m�p�u�s�L�o�g�i�x�_�K�8�
-�
-�
